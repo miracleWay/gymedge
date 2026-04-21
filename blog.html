@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="shortcut icon" href="./assets/img/favicon.ico">
+		<title>Blog</title>
+		<link rel="modulepreload" crossorigin href="./js/common.min.js?v=1776764428504">
+		<script type="module" crossorigin="" src="./js/main.min.js?v=1776764428504"></script>
+		<script type="module" crossorigin="" src="./js/rating.min.js?v=1776764428504"></script>
+		<link rel="stylesheet" crossorigin="" href="./css/main.min.css?v=1776764428504">
+		<link rel="stylesheet" crossorigin="" href="./css/rating.min.css?v=1776764428504">
+		<link rel="stylesheet" crossorigin="" href="./css/blog.min.css?v=1776764428504">
+		<link rel="preload" as="style" href="./css/webfonts.min.css">
+		<link rel="stylesheet" media="print" onload="this.onload=null;this.removeAttribute('media');" href="./css/webfonts.min.css">
+	</head>
+	<body>
+		<div class="wrapper">
+			<header data-fls-header="" class="header">
+				<div class="header__container">
+					<a href="index.html" class="header__logo">GymEdge</a>
+					<div data-fls-dynamic=".header__container, 767.98, 3" class="header__wrapper-menu">
+						<div class="header__menu menu">
+							<button type="button" data-fls-menu="" class="menu__icon icon-menu">
+								<span></span>
+							</button>
+							<nav class="menu__body">
+								<ul class="menu__list">
+									<li class="menu__item">
+										<a href="about.html" class="menu__link">About Us</a>
+									</li>
+									<li class="menu__item">
+										<a href="classes" class="menu__link">Classes</a>
+									</li>
+									<li class="menu__item">
+										<a href="pricing" class="menu__link">Pricing</a>
+									</li>
+									<li class="menu__item">
+										<a href="blog" class="menu__link menu__link--active">Blog</a>
+									</li>
+									<li class="menu__item">
+										<a href="contact" class="menu__link">Contact Us</a>
+									</li>
+								</ul>
+							</nav>
+						</div>
+						<!--
+<fetch url="@components/layout/menu/menu.json">
+<each loop='item in response'>
+</each>
+</fetch>
+-->
+					</div>
+					<button type="button" class="header__button button button--trans">Become a Member</button>
+				</div>
+			</header>
+			<main class="page">
+				<div data-fls-blog="" class="blog">
+					<section class="blog__hero hero">
+						<div class="hero__container">
+							<div class="hero__content">
+								<h1 class="hero__title title">Our Blog</h1>
+								<div class="hero__text">
+									<p>
+										Dive into our blog for expert guidance on workout routines, nutrition, and mental well-being,
+                        empowering you to take control of your fitness journey.
+									</p>
+								</div>
+								<a href="#" class="hero__link button">Let's Reach Your Peak</a>
+							</div>
+						</div>
+					</section>
+					<section class="blog__blogs blogs">
+						<div class="blogs__container">
+							<div class="blogs__header header-blogs">
+								<h2 class="header-blogs__title sub-title">Our Latest Blogs</h2>
+								<div class="header-blogs__text">
+									<p>
+										Stay informed, stay motivated. Expert fitness tips, workouts, nutrition, and lifestyle
+                        inspiration.
+									</p>
+								</div>
+							</div>
+							<div class="blogs__body body-blogs">
+								<figure class="body-blogs__main main-blog">
+									<iframe class="main-blog__video" width="560" height="315" src="https://www.youtube.com/embed/mhv4K-vl-Qk?si=piSBi7ti_cVSF0Ud" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+									<figcaption class="main-blog__text">
+										<h5 class="main-blog__title">
+											Conquering Consistency: How to Make Exercise Habit You
+                            Love
+										</h5>
+										<div class="main-blog__date">Benjamin - Sep 6, 2024</div>
+									</figcaption>
+								</figure>
+								<div class="body-blogs__articles">
+									<a href="#" class="body-blogs__article article-blogs">
+										<div class="article-blogs__body">
+											<h4 class="article-blogs__title">
+												Fuel Your Fitness: A Guide to Nutritionfor Peak
+                                Performance
+											</h4>
+											<div class="article-blogs__date">David - Sep 9, 2024</div>
+										</div>
+										<div class="article-blogs__image">
+											<picture>
+												<source media="(max-width: 600px)" srcset="./assets/img/blogs/fuel-article-600.webp" type="image/webp">
+												<img alt="Food pictures" src="./assets/img/blogs/fuel-article.webp">
+											</picture>
+										</div>
+									</a>
+									<a href="#" class="body-blogs__article article-blogs">
+										<div class="article-blogs__body">
+											<h4 class="article-blogs__title">
+												Weight Loss: A Sustainable Approach for a Healthier
+                                You
+											</h4>
+											<div class="article-blogs__date">Jessica - Sep 9, 2024</div>
+										</div>
+										<div class="article-blogs__image">
+											<picture>
+												<source media="(max-width: 600px)" srcset="./assets/img/blogs/weight-loss-article-600.webp" type="image/webp">
+												<img alt="Image pricing women measures weight" src="./assets/img/blogs/weight-loss-article.webp">
+											</picture>
+										</div>
+									</a>
+								</div>
+							</div>
+						</div>
+					</section>
+					<section class="blog__articles articles-blog">
+						<div class="articles-blog__container">
+							<div class="articles-blog__header">
+								<h2 class="articles-blog__title sub-title">All Blogs</h2>
+							</div>
+							<div class="articles-blog__body">
+								<a href="#" class="articles-blog__item">
+									<div class="articles-blog__image">
+										<picture>
+											<source media="(max-width: 600px)" srcset="./assets/img/blogs/exercises-600.webp" type="image/webp">
+											<img alt="Photo with 2 girls exercising" src="./assets/img/blogs/exercises.webp">
+										</picture>
+									</div>
+									<div class="articles-blog__content">
+										<h5 class="articles-blog__section">Excersice</h5>
+										<h3 class="articles-blog__semi-title">
+											Ignite Your Fitness Journey: Exercise Essentials for
+                            Everyone
+										</h3>
+										<div class="articles-blog__info">
+											<div class="articles-blog__date --icon-date">Jun 22, 2024 |</div>
+											<div class="articles-blog__author">
+												<div class="articles-blog__photo">
+													<picture>
+														<img alt="Benjamin's photo" src="./assets/img/blogs/authors/benjamin.webp">
+													</picture>
+												</div>
+												<div class="articles-blog__name">Benjamin</div>
+											</div>
+										</div>
+									</div>
+								</a>
+								<a href="#" class="articles-blog__item">
+									<div class="articles-blog__image">
+										<picture>
+											<source media="(max-width: 600px)" srcset="./assets/img/blogs/nutrition-600.webp" type="image/webp">
+											<img alt="Photo of healthy food" src="./assets/img/blogs/nutrition.webp">
+										</picture>
+									</div>
+									<div class="articles-blog__content">
+										<h5 class="articles-blog__section">Nutrition</h5>
+										<h3 class="articles-blog__semi-title">
+											Fuel Your Fitness: Power Up Your Performance with
+                            Nutrition
+										</h3>
+										<div class="articles-blog__info">
+											<div class="articles-blog__date --icon-date">Jun 22, 2024 |</div>
+											<div class="articles-blog__author">
+												<div class="articles-blog__photo">
+													<picture>
+														<img alt="David's photo" src="./assets/img/blogs/authors/david.webp">
+													</picture>
+												</div>
+												<div class="articles-blog__name">David</div>
+											</div>
+										</div>
+									</div>
+								</a>
+								<a href="#" class="articles-blog__item">
+									<div class="articles-blog__image">
+										<picture>
+											<source media="(max-width: 600px)" srcset="./assets/img/blogs/shedding-600.webp" type="image/webp">
+											<img alt="Photo with 1 girl with fruits" src="./assets/img/blogs/shedding.webp">
+										</picture>
+									</div>
+									<div class="articles-blog__content">
+										<h5 class="articles-blog__section">Weight loss</h5>
+										<h3 class="articles-blog__semi-title">
+											Shedding Pounds, Gaining Strength: A Fitness-Focused
+                            Weight Loss Blog
+										</h3>
+										<div class="articles-blog__info">
+											<div class="articles-blog__date --icon-date">Jun 22, 2024 |</div>
+											<div class="articles-blog__author">
+												<div class="articles-blog__photo">
+													<picture>
+														<img alt="Jessica's photo" src="./assets/img/blogs/authors/jessica.webp">
+													</picture>
+												</div>
+												<div class="articles-blog__name">Jessica</div>
+											</div>
+										</div>
+									</div>
+								</a>
+								<a href="#" class="articles-blog__item">
+									<div class="articles-blog__image">
+										<picture>
+											<source media="(max-width: 600px)" srcset="./assets/img/blogs/potential-600.webp" type="image/webp">
+											<img alt="Photo with girl and boy exercising" src="./assets/img/blogs/potential.webp">
+										</picture>
+									</div>
+									<div class="articles-blog__content">
+										<h5 class="articles-blog__section">Excersice</h5>
+										<h3 class="articles-blog__semi-title">
+											Unlock Your Fitness Potential: Essential Exercise
+                            Knowledge for Everyone
+										</h3>
+										<div class="articles-blog__info">
+											<div class="articles-blog__date --icon-date">Jun 22, 2024 |</div>
+											<div class="articles-blog__author">
+												<div class="articles-blog__photo">
+													<picture>
+														<img alt="Benjamin's photo" src="./assets/img/blogs/authors/benjamin.webp">
+													</picture>
+												</div>
+												<div class="articles-blog__name">Benjamin</div>
+											</div>
+										</div>
+									</div>
+								</a>
+								<a href="#" class="articles-blog__item">
+									<div class="articles-blog__image">
+										<picture>
+											<source media="(max-width: 600px)" srcset="./assets/img/blogs/fuel-600.webp" type="image/webp">
+											<img alt="Photo of girl eating healthy food" src="./assets/img/blogs/fuel.webp">
+										</picture>
+									</div>
+									<div class="articles-blog__content">
+										<h5 class="articles-blog__section">Nutrition</h5>
+										<h3 class="articles-blog__semi-title">
+											Fuel Your Fitness Journey: A Guide to Nutrition for All
+                            Fitness Goals
+										</h3>
+										<div class="articles-blog__info">
+											<div class="articles-blog__date --icon-date">Jun 22, 2024 |</div>
+											<div class="articles-blog__author">
+												<div class="articles-blog__photo">
+													<picture>
+														<img alt="David's photo" src="./assets/img/blogs/authors/david.webp">
+													</picture>
+												</div>
+												<div class="articles-blog__name">David</div>
+											</div>
+										</div>
+									</div>
+								</a>
+								<a href="#" class="articles-blog__item">
+									<div class="articles-blog__image">
+										<picture>
+											<source media="(max-width: 600px)" srcset="./assets/img/blogs/myths-600.webp" type="image/webp">
+											<img alt="Image with weight and food on the background" src="./assets/img/blogs/myths.webp">
+										</picture>
+									</div>
+									<div class="articles-blog__content">
+										<h5 class="articles-blog__section">Nutrition</h5>
+										<h3 class="articles-blog__semi-title">
+											Debunking Diet Myths: Separating Fact from Fad in Fitness
+                            Nutrition
+										</h3>
+										<div class="articles-blog__info">
+											<div class="articles-blog__date --icon-date">Jun 22, 2024 |</div>
+											<div class="articles-blog__author">
+												<div class="articles-blog__photo">
+													<picture>
+														<img alt="David's photo" src="./assets/img/blogs/authors/david.webp">
+													</picture>
+												</div>
+												<div class="articles-blog__name">David</div>
+											</div>
+										</div>
+									</div>
+								</a>
+							</div>
+						</div>
+					</section>
+					<section class="blog__reviews reviews">
+						<div data-fls-slider="" class="reviews__slider swiper">
+							<div class="reviews__wrapper swiper-wrapper">
+								<article class="reviews__item reviews__slide swiper-slide">
+									<div class="reviews__image">
+										<picture>
+											<img alt="Photo of Joanne" src="./assets/img/reviews/joanne.webp">
+										</picture>
+									</div>
+									<div class="reviews__body">
+										<div class="reviews__text">
+											<blockquote>
+												“Before joining FitFlex, I was stuck in a fitness rut.But the trainers here are
+                                amazing, and thecommunity is so supportive! It's like a secondhome to me now."
+											</blockquote>
+										</div>
+										<div data-fls-rating="" data-fls-rating-value="5" class="rating"></div>
+										<h5 class="reviews__name">Joanne</h5>
+									</div>
+								</article>
+								<article class="reviews__item reviews__slide swiper-slide">
+									<div class="reviews__image">
+										<picture>
+											<img alt="Photo of Caleb" src="./assets/img/reviews/galeb.webp">
+										</picture>
+									</div>
+									<div class="reviews__body">
+										<div class="reviews__text">
+											<blockquote>
+												"I used to dread going to the gym, but FitFlex changed that for
+                                me. The
+                                variety of
+                                pricing ensures I never get bored, and I genuinely look forward to each
+                                workout
+                                session!"
+											</blockquote>
+										</div>
+										<div data-fls-rating="" data-fls-rating-value="5" class="rating"></div>
+										<h5 class="reviews__name">Caleb</h5>
+									</div>
+								</article>
+								<article class="reviews__item reviews__slide swiper-slide">
+									<div class="reviews__image">
+										<picture>
+											<img alt="Photo of Donna" src="./assets/img/reviews/donna.webp">
+										</picture>
+									</div>
+									<div class="reviews__body">
+										<div class="reviews__text">
+											<blockquote>
+												"Not only have I seen incredible physical results, but I've also gained a
+                                newfound confidence and sense of accomplishment. FitFlex Gym isn't just a place to work
+                                out"
+											</blockquote>
+										</div>
+										<div data-fls-rating="" data-fls-rating-value="5" class="rating"></div>
+										<h5 class="reviews__name">Donna</h5>
+									</div>
+								</article>
+								<article class="reviews__item reviews__slide swiper-slide">
+									<div class="reviews__image">
+										<picture>
+											<img alt="Photo of Caleb" src="./assets/img/reviews/galeb.webp">
+										</picture>
+									</div>
+									<div class="reviews__body">
+										<div class="reviews__text">
+											<blockquote>
+												"I used to dread going to the gym, but FitFlex changed that for
+                                me. The
+                                variety of
+                                pricing ensures I never get bored, and I genuinely look forward to each
+                                workout
+                                session!"
+											</blockquote>
+										</div>
+										<div data-fls-rating="" data-fls-rating-value="5" class="rating"></div>
+										<h5 class="reviews__name">Caleb</h5>
+									</div>
+								</article>
+								<article class="reviews__item reviews__slide swiper-slide">
+									<div class="reviews__image">
+										<picture>
+											<img alt="Photo of Caleb" src="./assets/img/reviews/galeb.webp">
+										</picture>
+									</div>
+									<div class="reviews__body">
+										<div class="reviews__text">
+											<blockquote>
+												"I used to dread going to the gym, but FitFlex changed that for
+                                me. The
+                                variety of
+                                pricing ensures I never get bored, and I genuinely look forward to each
+                                workout
+                                session!"
+											</blockquote>
+										</div>
+										<div data-fls-rating="" data-fls-rating-value="5" class="rating"></div>
+										<h5 class="reviews__name">Caleb</h5>
+									</div>
+								</article>
+								<article class="reviews__item reviews__slide swiper-slide">
+									<div class="reviews__image">
+										<picture>
+											<img alt="Photo of Caleb" src="./assets/img/reviews/galeb.webp">
+										</picture>
+									</div>
+									<div class="reviews__body">
+										<div class="reviews__text">
+											<blockquote>
+												"I used to dread going to the gym, but FitFlex changed that for
+                                me. The
+                                variety of
+                                pricing ensures I never get bored, and I genuinely look forward to each
+                                workout
+                                session!"
+											</blockquote>
+										</div>
+										<div data-fls-rating="" data-fls-rating-value="5" class="rating"></div>
+										<h5 class="reviews__name">Caleb</h5>
+									</div>
+								</article>
+							</div>
+						</div>
+					</section>
+					<section class="blog__member member">
+						<div class="member__container">
+							<div class="member__content">
+								<h1 class="member__title sub-title">READY TO START YOUR JOURNEY WITH GymEdge</h1>
+								<div class="member__label">Reserve Your Spot Today!</div>
+								<a href="#" class="member__link button">Become a Member</a>
+							</div>
+						</div>
+					</section>
+				</div>
+			</main>
+			<footer data-fls-footer="" class="footer">
+				<div class="footer__container">
+					<h1 class="footer__title title">GymEdge</h1>
+					<div class="footer__bottom">
+						<div class="footer__rights">Copyright 2024 GymEdge. All rights reserved.</div>
+						<div class="footer__socials">
+							<a href="#" class="footer__social --icon-social-inst"></a>
+							<a href="#" class="footer__social --icon-social-linked"></a>
+							<a href="#" class="footer__social --icon-social-youtube"></a>
+							<a href="#" class="footer__social --icon-social-x"></a>
+							<a href="#" class="footer__social --icon-social-robot"></a>
+						</div>
+					</div>
+				</div>
+			</footer>
+		</div>
+	</body>
+</html>
